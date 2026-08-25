@@ -1,0 +1,6 @@
+{
+  "name": "Google Maps 多站點路徑最佳化與分組工具",
+  "description": "將大量 Google Maps 站點連結加上自訂起點，運用 AI 與 TSP 演算法自動拆分為每組不超過 26 個站點的最佳路徑群組，並提供一鍵開啟 Google Maps 編輯導航連結。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
